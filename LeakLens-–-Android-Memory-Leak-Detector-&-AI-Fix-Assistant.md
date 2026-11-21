@@ -127,7 +127,7 @@ A: Yes. Custom inspection logic and `ObjectInspectors` handle Compose structures
 ---
 
 ## 🛠️ Contributing
-Interested in adding a new detector or contributing to LeakLens? Check out our [Contributing Guide](CONTRIBUTING.md).
+Interested in adding a new detector or contributing to LeakLens? Check out our [Contributing Guide](https://github.com/dev-vikas-soni/leak-lens/blob/main/CONTRIBUTING.md).
 
 ---
 *Wiki maintained by [Vikas Soni](https://github.com/dev-vikas-soni)*
